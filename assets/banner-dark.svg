@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-label="Logan Merazzi, Senior Data Engineer">
+<rect width="1200" height="240" rx="16" fill="#0d1117"/>
+<g stroke="#1b222c" stroke-width="1" fill="none"><path d="M0 0V240" /><path d="M40 0V240" /><path d="M80 0V240" /><path d="M120 0V240" /><path d="M160 0V240" /><path d="M200 0V240" /><path d="M240 0V240" /><path d="M280 0V240" /><path d="M320 0V240" /><path d="M360 0V240" /><path d="M400 0V240" /><path d="M440 0V240" /><path d="M480 0V240" /><path d="M520 0V240" /><path d="M560 0V240" /><path d="M600 0V240" /><path d="M640 0V240" /><path d="M680 0V240" /><path d="M720 0V240" /><path d="M760 0V240" /><path d="M800 0V240" /><path d="M840 0V240" /><path d="M880 0V240" /><path d="M920 0V240" /><path d="M960 0V240" /><path d="M1000 0V240" /><path d="M1040 0V240" /><path d="M1080 0V240" /><path d="M1120 0V240" /><path d="M1160 0V240" /><path d="M1200 0V240" /><path d="M0 0H1200" /><path d="M0 40H1200" /><path d="M0 80H1200" /><path d="M0 120H1200" /><path d="M0 160H1200" /><path d="M0 200H1200" /><path d="M0 240H1200" /></g>
+<g fill="#3fb6ff" opacity="0.22"><rect x="770" y="154" width="20" height="56" rx="3"/><rect x="810" y="176" width="20" height="34" rx="3"/><rect x="850" y="145" width="20" height="65" rx="3"/><rect x="890" y="189" width="20" height="21" rx="3"/><rect x="930" y="186" width="20" height="24" rx="3"/><rect x="970" y="183" width="20" height="27" rx="3"/><rect x="1010" y="149" width="20" height="61" rx="3"/><rect x="1050" y="188" width="20" height="22" rx="3"/><rect x="1090" y="131" width="20" height="79" rx="3"/><rect x="1130" y="168" width="20" height="42" rx="3"/></g>
+<path d="M760 170 L840 110 L920 140 L1000 70 L1080 100 L1140 50" fill="none" stroke="#3fb6ff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="#3fb6ff"><circle cx="760" cy="170" r="6"/><circle cx="840" cy="110" r="6"/><circle cx="920" cy="140" r="6"/><circle cx="1000" cy="70" r="6"/><circle cx="1080" cy="100" r="6"/><circle cx="1140" cy="50" r="6"/></g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<text x="60" y="80" font-size="20" fill="#3fb6ff">SELECT * FROM people WHERE curious = true;</text>
+<text x="56" y="145" font-size="56" font-weight="700" fill="#f0f6fc">Logan Merazzi</text>
+<text x="60" y="190" font-size="24" fill="#9198a1">Senior Data Engineer · Canoas, Brazil</text>
+</g>
+</svg>
